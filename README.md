@@ -181,5 +181,4 @@ Docs:
 
 ---
 
-## License
-MIT
+
